@@ -1,0 +1,65 @@
+/* Réglages des créneaux. */
+.ksps-wrap { max-width: 1100px; }
+.ksps-tab { margin-top: 18px; }
+.ksps-intro { max-width: 760px; font-size: 14px; line-height: 1.6; color: #3c434a; }
+.ksps-field { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 16px 0; }
+.ksps-week { max-width: 860px; }
+.ksps-week th[scope="row"] { width: 140px; font-weight: 600; vertical-align: top; padding-top: 14px; }
+.ksps-week td { vertical-align: top; }
+/* Champs ajoutés aux plages par une extension (ksps_schedule_head, ksps_period_fields). */
+.ksps-week__extra-head { float: right; font-weight: 400; color: #646970; }
+.ksps-periods { display: flex; flex-direction: column; gap: 6px; }
+.ksps-periods:empty { display: none; }
+.ksps-period { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.ksps-period__extra { margin-left: auto; }
+.ksps-period__extra input { width: 110px; }
+.ksps-remove-period, .ksps-remove-row { color: #b32d2e !important; font-size: 18px; line-height: 1; text-decoration: none !important; padding: 2px 6px !important; }
+.ksps-closed { display: none; color: #646970; font-style: italic; margin-right: 12px; }
+tr.is-closed .ksps-closed { display: inline-block; padding: 6px 0; }
+.ksps-add-period, .ksps-copy-monday { margin-top: 6px !important; margin-right: 14px !important; }
+.ksps-preview { max-width: 860px; margin: 24px 0 0; padding: 14px 18px; background: #f6f7f7; border: 1px solid #dcdcde; border-radius: 6px; }
+.ksps-preview h3 { margin: 0 0 8px; font-size: 14px; }
+.ksps-preview ul { margin: 0; }
+.ksps-preview li { margin: 0 0 4px; line-height: 1.6; }
+.form-table td fieldset label.ksps-choice, .ksps-choice { display: block; margin: 0 0 8px !important; }
+.ksps-inline { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0 0; }
+.ksps-closures { max-width: 860px; }
+.ksps-closures td { vertical-align: middle; }
+.ksps-help { max-width: 820px; }
+.ksps-faq { margin: 0 0 8px; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; }
+.ksps-faq summary { cursor: pointer; padding: 12px 16px; font-weight: 600; }
+.ksps-faq p { margin: 0; padding: 0 16px 14px; line-height: 1.6; }
+.ksps-list-table td { vertical-align: top; }
+/* Vue liste (points de retrait…) : pas de bouton « Enregistrer », chaque lieu a son formulaire. */
+.ksps-tab > form:has(> .ksps-list-table) > .submit { display: none; }
+@media (max-width: 782px) {
+	.ksps-week th[scope="row"] { width: auto; }
+	.ksps-period__extra { margin-left: 0; }
+}
+
+/* Champs de montant : place pour « 1 250,00 ». */
+.ksps-amount { width: 7em; }
+
+/* Bandeau et page « Time slots Pro ». */
+.ksps-banner { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin: 16px 0; padding: 14px 18px; background: #f0f6fc; border: 1px solid #c5d9ed; border-radius: 6px; max-width: 1060px; }
+.ksps-banner__text { flex: 1 1 380px; display: flex; flex-direction: column; gap: 2px; }
+.ksps-banner__text span { color: #50575e; }
+.ksps-banner__hide { color: #646970; font-size: 12px; }
+.ksps-up { max-width: 980px; }
+.ksps-up__hero { margin: 16px 0 20px; padding: 28px 30px; background: #2b2118; color: #fff; border-radius: 8px; }
+.ksps-up__hero h2 { color: #fff; font-size: 22px; line-height: 1.3; margin: 0 0 10px; }
+.ksps-up__hero p { color: #e7ddd3; font-size: 14px; line-height: 1.6; max-width: 680px; margin: 0 0 18px; }
+.ksps-up__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.ksps-up__card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 20px 22px; }
+.ksps-up__card h3 { margin: 0 0 12px; font-size: 15px; }
+.ksps-up__list { margin: 0; padding-left: 20px; list-style: disc; }
+.ksps-up__list li { margin: 0 0 8px; line-height: 1.55; }
+.ksps-up__list--free { list-style: none; padding-left: 0; }
+.ksps-up__list--free li::before { content: "✓"; color: #008a20; font-weight: 700; margin-right: 8px; }
+.ksps-up__how { margin-top: 16px; }
+.ksps-up__steps { margin: 0; padding-left: 22px; }
+.ksps-up__steps li { margin: 0 0 8px; line-height: 1.55; }
+@media (max-width: 782px) {
+	.ksps-up__cols { grid-template-columns: 1fr; }
+	.ksps-up__hero { padding: 22px 18px; }
+}
