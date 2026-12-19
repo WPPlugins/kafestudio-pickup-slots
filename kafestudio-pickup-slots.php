@@ -2,7 +2,7 @@
 /**
  * Plugin Name:          Kafé Pickup & Delivery Time Slots for WooCommerce
  * Description:          Let customers choose a pickup time slot at checkout. Opening hours per weekday, order deadline (e.g. order before 8:45 am for the same day), closing days and holidays. Works with the block checkout and the classic checkout.
- * Version:              0.1.5
+ * Version:              1.0.0
  * Author:               Kafé Studio
  * Author URI:           https://kafestudio.fr
  * License:              GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'KSPS_VERSION', '0.1.5' );
+define( 'KSPS_VERSION', '1.0.0' );
 define( 'KSPS_FILE', __FILE__ );
 define( 'KSPS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'KSPS_URL', plugin_dir_url( __FILE__ ) );

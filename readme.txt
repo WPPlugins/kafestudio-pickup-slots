@@ -2,9 +2,9 @@
 Contributors: fabiendst
 Tags: pickup, time slots, delivery date, click and collect, order deadline
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 0.1.5
+Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -88,6 +88,12 @@ This plugin does not connect to any external service and sends no data anywhere.
 The "Time slots Pro" admin page only contains links, opened if you click them: the Freemius checkout page to buy the separate Pro plugin (https://checkout.freemius.com/) and the Freemius customer area (https://users.freemius.com/). Freemius terms: https://freemius.com/terms/ – privacy policy: https://freemius.com/privacy/.
 
 == Changelog ==
+
+= 1.0.0 =
+* First stable release. Same features as 0.1.6, no functional change.
+
+= 0.1.6 =
+* Maintenance release for the separate Pro plugin (Freemius SDK 2.13.5). No change in this plugin.
 
 = 0.1.5 =
 * Translation files are no longer bundled: translations come from translate.wordpress.org. "Plugin language" lists the languages whose translation is installed.
